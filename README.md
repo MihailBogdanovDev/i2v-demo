@@ -14,7 +14,7 @@ Below you can see a working Image-to-Video pipeline. The process is as follows:
 - Base I2V structure is in place when generating through this tool.
 - Structure is as follows: 
 
-https://github.com/user-attachments/assets/f9f1df5b-103a-487d-ad52-a47fa889bd96
+<img width="1607" height="1036" alt="Image" src="https://github.com/user-attachments/assets/d78e5a29-89be-49e5-bb08-1fa77c84be07" />
 
 - Every part of the process is its own function
 - Based on selected functions an AWS State machine is created
